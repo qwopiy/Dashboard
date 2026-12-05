@@ -112,8 +112,9 @@ button { cursor: pointer; }
 .chart-tooltip strong { display: block; margin-bottom: 3px; color: #40372e; font-size: 10px; }
 .tooltip-line { display: flex; align-items: center; gap: 6px; }
 .tooltip-dot { width: 7px; height: 7px; display: inline-block; border-radius: 50%; }
-.brand-legend { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; padding-top: 8px; }
-.brand-legend span { display: inline-flex; gap: 5px; align-items: center; color: #837b72; font-size: 9px; }
+.brand-legend { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; padding-top: 8px; }
+.brand-legend span { display: inline-flex; gap: 4px; align-items: center; color: #837b72; font-size: 8px; white-space: nowrap; }
+.brand-legend i { width: 6px; height: 6px; }
 .chart-footnote { margin: 6px 0 0; color: #a29a91; text-align: center; font-size: 8px; }
 .chart-empty { min-height: 120px; display: grid; place-items: center; color: #a49b91; font-size: 11px; }
 .donut-wrap { position: relative; }

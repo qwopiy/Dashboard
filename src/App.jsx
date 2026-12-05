@@ -65,6 +65,13 @@ const PAGE_TITLES = {
 };
 
 const BRAND_ORDER = Object.keys(BRAND_COLORS);
+const BRAND_AXIS_LABELS = {
+  'Tomoro Coffee': 'Tomoro',
+  'Kopi Kenangan': 'Kenangan',
+  'Fore Coffee': 'Fore',
+  'Point Coffee': 'Point',
+  'Kopi Janji Jiwa': 'Janji Jiwa',
+};
 const TOOLTIP_STYLE = {
   border: '1px solid #ebe8e3',
   borderRadius: 12,
@@ -162,7 +169,7 @@ function ComparisonChart({ rows, field, title, subtitle, format = 'number', comp
                   </>
                 ) : (
                   <>
-                    <XAxis dataKey="name" type="category" tickLine={false} axisLine={false} tick={{ fontSize: 10, fill: '#625b53' }} interval={0} />
+                    <XAxis dataKey="name" type="category" tickLine={false} axisLine={false} tick={{ fontSize: 10, fill: '#625b53' }} tickFormatter={(brand) => BRAND_AXIS_LABELS[brand] || brand} interval={0} />
                     <YAxis type="number" tickLine={false} axisLine={false} tick={{ fontSize: 10, fill: '#948d85' }} tickFormatter={(value) => formatValue(value, format, true)} />
                   </>
                 )}
